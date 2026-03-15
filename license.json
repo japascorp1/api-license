@@ -1,0 +1,9 @@
+{
+  "success": true,
+  "valid": true,
+  "license": "HEI-QUALQUER-123456",
+  "plan": "lifetime",
+  "expiresAt": "2099-12-31T23:59:59.999Z",
+  "userId": "fake-user-123",
+  "message": "License activated successfully"
+}
